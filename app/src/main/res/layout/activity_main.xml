@@ -4,10 +4,10 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#000000"
-    android:padding="16dp">
+    android:padding="4dp">
 
     <LinearLayout
-        android:layout_width="wrap_content"
+        android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_centerInParent="true"
         android:gravity="center"
@@ -17,9 +17,10 @@
             android:id="@+id/tvTime"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:maxLines="1"
             android:text="00:00:00"
             android:textColor="#FFFFFF"
-            android:textSize="96sp"
+            android:textSize="125sp"
             android:textStyle="bold"
             android:includeFontPadding="false"
             android:fontFamily="sans-serif" />
@@ -28,10 +29,11 @@
             android:id="@+id/tvDate"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="12dp"
+            android:layout_marginTop="6dp"
+            android:maxLines="1"
             android:text="01 Ocak 2026 Perşembe"
             android:textColor="#FFFFFF"
-            android:textSize="28sp"
+            android:textSize="36sp"
             android:textStyle="normal"
             android:fontFamily="sans-serif" />
     </LinearLayout>
@@ -44,49 +46,49 @@
         android:layout_centerHorizontal="true"
         android:orientation="horizontal"
         android:background="#1A1A1A"
-        android:padding="8dp"
+        android:padding="6dp"
         android:visibility="visible">
 
         <Button
             android:id="@+id/btnWhite"
-            android:layout_width="36dp"
-            android:layout_height="36dp"
-            android:layout_margin="4dp"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:layout_margin="3dp"
             android:background="#FFFFFF" />
 
         <Button
             android:id="@+id/btnGreen"
-            android:layout_width="36dp"
-            android:layout_height="36dp"
-            android:layout_margin="4dp"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:layout_margin="3dp"
             android:background="#00FF41" />
 
         <Button
             android:id="@+id/btnCyan"
-            android:layout_width="36dp"
-            android:layout_height="36dp"
-            android:layout_margin="4dp"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:layout_margin="3dp"
             android:background="#00E5FF" />
 
         <Button
             android:id="@+id/btnAmber"
-            android:layout_width="36dp"
-            android:layout_height="36dp"
-            android:layout_margin="4dp"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:layout_margin="3dp"
             android:background="#FFB300" />
 
         <Button
             android:id="@+id/btnRed"
-            android:layout_width="36dp"
-            android:layout_height="36dp"
-            android:layout_margin="4dp"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:layout_margin="3dp"
             android:background="#FF1744" />
 
         <Button
             android:id="@+id/btnPurple"
-            android:layout_width="36dp"
-            android:layout_height="36dp"
-            android:layout_margin="4dp"
+            android:layout_width="34dp"
+            android:layout_height="34dp"
+            android:layout_margin="3dp"
             android:background="#D500F9" />
     </LinearLayout>
 
